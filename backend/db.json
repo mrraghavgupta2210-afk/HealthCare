@@ -1,0 +1,127 @@
+{
+  "users": {
+    "doctor1": {
+      "password": "password",
+      "role": "doctor",
+      "name": "Dr. Evelyn Reed"
+    },
+    "patient1": {
+      "password": "password",
+      "role": "patient",
+      "name": "Maria Garcia"
+    }
+  },
+  "doctors": [
+    "Dr. Evelyn Reed",
+    "Dr. Marcus Chen",
+    "Dr. Sofia Patel"
+  ],
+  "appointments": [
+    {
+      "id": 1,
+      "patient_username": "patient1",
+      "patient_name": "Maria Garcia",
+      "doctor": "Dr. Evelyn Reed",
+      "datetime": "2025-09-20T14:00:00",
+      "status": "accepted",
+      "doctor_notes": "Patient seems to be responding well to treatment. Follow up in 2 weeks."
+    },
+    {
+      "id": 2,
+      "patient_username": "patient1",
+      "patient_name": "Maria Garcia",
+      "doctor": "Dr. Marcus Chen",
+      "datetime": "2025-09-22T11:30:00",
+      "status": "pending",
+      "doctor_notes": ""
+    },
+    {
+      "id": 3,
+      "patient_username": "patient1",
+      "patient_name": "Maria Garcia",
+      "doctor": "Dr. Evelyn Reed",
+      "status": "accepted",
+      "request_form": {
+        "reason": "fvbkl,",
+        "symptoms": "asbgnh",
+        "medical_history": "dsfggnh",
+        "medications": "sdfgnhmj",
+        "allergies": "gefsdqs"
+      },
+      "document_path": "/uploads/patient1-1758204028433-mat lab ex.1.pdf",
+      "document_name": "mat lab ex.1.pdf"
+    },
+    {
+      "id": 4,
+      "patient_username": "patient1",
+      "patient_name": "Maria Garcia",
+      "doctor": "Dr. Evelyn Reed",
+      "status": "accepted",
+      "request_form": {
+        "reason": "dvfbgnhm",
+        "symptoms": "dshfbjgk",
+        "medical_history": "dhbjfokb",
+        "medications": "hvbjk",
+        "allergies": "nbcsk"
+      },
+      "document_path": "/uploads/patient1-1758204146081-mat lab ex.1.pdf",
+      "document_name": "mat lab ex.1.pdf"
+    }
+  ],
+  "medical_forms": {
+    "patient1": {
+      "name": "Maria Garcia",
+      "age": 34,
+      "symptoms": "Occasional headaches...",
+      "medical_history": "None",
+      "allergies": "Penicillin",
+      "medications": "None"
+    }
+  },
+  "prescriptions": {
+    "patient1": []
+  },
+  "appointment_id_counter": 5,
+  "chats": {
+    "3": [
+      {
+        "text": "ap it ",
+        "sender": "Patient",
+        "role": "patient",
+        "time": "2025-09-18T14:00:48.106Z"
+      },
+      {
+        "text": "okay",
+        "sender": "Doctor",
+        "role": "doctor",
+        "time": "2025-09-18T14:01:07.650Z"
+      },
+      {
+        "text": "ewrtgt",
+        "sender": "Doctor",
+        "role": "doctor",
+        "time": "2025-09-18T14:01:22.024Z"
+      },
+      {
+        "text": "sdfg",
+        "sender": "Patient",
+        "role": "patient",
+        "time": "2025-09-18T14:01:46.715Z"
+      }
+    ],
+    "4": [
+      {
+        "text": "hey",
+        "sender": "Patient",
+        "role": "patient",
+        "time": "2025-09-18T14:02:59.288Z"
+      },
+      {
+        "text": "hlpo",
+        "sender": "Doctor",
+        "role": "doctor",
+        "time": "2025-09-18T14:03:02.917Z"
+      }
+    ]
+  }
+}
